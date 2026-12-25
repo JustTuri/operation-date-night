@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#1e5e3e"/>
+  <circle cx="120" cy="105" r="46" fill="#d7f2e3" opacity="0.22"/>
+  <text x="120" y="118" text-anchor="middle" font-size="68">🎵</text>
+  <text x="120" y="176" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#fff">SHARED MEMORY #3</text>
+  <text x="120" y="196" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#d3eddf">Replace in config/media.js</text>
+</svg>

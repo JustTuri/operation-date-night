@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#fff3a1"/>
+  <rect x="8" y="8" width="304" height="184" fill="none" stroke="#1a1f2b" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(80,105)">
+    <ellipse cx="0" cy="14" rx="28" ry="16" fill="#fff" stroke="#1a1f2b" stroke-width="3"/>
+    <path d="M12 0 C16 -20 24 -34 32 -32 C40 -30 38 -18 28 -10 C22 -4 20 8 20 14" fill="#fff" stroke="#1a1f2b" stroke-width="3"/>
+    <polygon points="35,-28 54,-24 36,-19" fill="#e67a00" stroke="#1a1f2b" stroke-width="2"/>
+    <circle cx="31" cy="-26" r="2.6" fill="#1a1f2b"/>
+  </g>
+  <text x="195" y="86" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#b42318">EVIDENCE #WF-07</text>
+  <text x="195" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1a1f2b">Peace was never</text>
+  <text x="195" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1a1f2b">on Form DRA-1040.</text>
+  <text x="160" y="176" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#4e5563">Replace via config/media.js -> gooseMemeImage</text>
+</svg>

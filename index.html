@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Department of Romantic Affairs — Case File Authorization Portal</title>
+  <meta name="description" content="Official-looking fictional federal portal for processing Form DRA-1040-R: Authorization for One (1) Date." />
+  <meta name="theme-color" content="#0B1F3A" />
+  <link rel="icon" href="./assets/images/dra-seal.svg" type="image/svg+xml" />
+
+  <!-- Optional web fonts (graceful system fallbacks configured in styles/tokens.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+  <link rel="stylesheet" href="./styles/stages.css" />
+  <link rel="stylesheet" href="./styles/goose.css" />
+</head>
+<body>
+  <!-- Thin fictional-agency utility banner (USWDS parody) -->
+  <div class="gov-banner" role="banner">
+    <div class="gov-banner__inner">
+      <div class="gov-banner__left">
+        <span class="gov-flag" aria-hidden="true"></span>
+        <span>An official website of the Department of Romantic Affairs</span>
+        <button type="button" class="gov-banner__toggle" id="btn-gov-banner-info" aria-expanded="false">
+          Here's how you know ▾
+        </button>
+      </div>
+      <div class="gov-banner__right">
+        <span class="badge-case" id="header-case-id">CASE #DRA-2026-0419</span>
+        <button type="button" class="util-btn" id="btn-toggle-audio" title="Toggle sound effects" aria-label="Toggle sound effects">
+          <span id="audio-icon">🔊</span> <span class="hide-sm" id="audio-label">SFX On</span>
+        </button>
+        <button type="button" class="util-btn" id="btn-toggle-goose" title="Toggle Agent Honk containment" aria-label="Toggle goose containment">
+          🪿 <span class="hide-sm" id="goose-label">Goose Active</span>
+        </button>
+      </div>
+    </div>
+    <div class="gov-banner__details" id="gov-banner-details" hidden>
+      <div class="gov-banner__details-grid">
+        <div>
+          <strong>Official department notice:</strong> This portal uses authorized DRA seals and mandatory paperwork. It holds complete and total jurisdiction over your upcoming date (pending approval).
+        </div>
+        <div>
+          <strong>Secure romantic transmission:</strong> Email OTP verification verifies your inbox ownership securely.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Agency Masthead -->
+  <header class="masthead" id="masthead">
+    <div class="masthead__inner">
+      <div class="masthead__brand">
+        <img src="./assets/images/dra-seal.svg" alt="Department of Romantic Affairs Fictional Seal" class="masthead__seal" id="agency-seal" />
+        <div>
+          <p class="masthead__eyebrow" id="active-dept-eyebrow">DEPARTMENT OF ROMANTIC AFFAIRS · EST. WHENEVER</p>
+          <h1 class="masthead__title" id="agency-title">Office of Date Authorization</h1>
+        </div>
+      </div>
+      <div class="masthead__status">
+        <div class="status-chip">
+          <span class="status-dot" id="system-status-dot"></span>
+          <span id="active-dept-code">DEPT: DRA</span>
+        </div>
+        <div class="masthead__backlog" id="backlog-ticker" aria-live="off">
+          Backlog: 47,291 paper clips · 18 jammed printers
+        </div>
+      </div>
+    </div>
+
+    <!-- Misleading / Comedic Progress Bar -->
+    <div class="progress-rail" aria-label="Application routing progress">
+      <div class="progress-rail__meta">
+        <span id="progress-stage-label">Stage 1 of 12 · Initial Intake</span>
+        <span id="progress-percent-label">Jurisdiction Pending · 4%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill" style="width: 4%"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <div class="app-shell">
+    <!-- Case Routing Sidebar -->
+    <aside class="case-sidebar" id="case-sidebar" aria-label="Case routing steps">
+      <div class="case-sidebar__header">
+        <span>ROUTING DOCKET</span>
+        <button type="button" class="sidebar-collapse-btn" id="btn-sidebar-toggle" aria-expanded="true" aria-label="Toggle routing docket">☰</button>
+      </div>
+      <nav class="case-nav" id="case-nav"></nav>
+      <div class="case-sidebar__footer">
+        <button type="button" class="btn-link-subtle" id="btn-open-achievements">
+          ★ Commendations (<span id="achievement-count">0</span>)
+        </button>
+        <button type="button" class="btn-link-subtle" id="btn-reset-case">
+          ↺ Reset Case File
+        </button>
+      </div>
+    </aside>
+
+    <!-- Active Document Canvas -->
+    <main class="document-area" id="main-content" tabindex="-1">
+      <!-- Live interdepartmental toast banner slot -->
+      <div class="routing-ribbon" id="routing-ribbon" hidden></div>
+
+      <!-- Current Stage Container -->
+      <section class="stage-container" id="stage-root" aria-live="polite">
+        <noscript>
+          <div class="paper-card">
+            <h2>JavaScript Required (Form JS-404)</h2>
+            <p>The Department of Romantic Affairs regrettably requires JavaScript to stamp your paperwork, chase buttons, and deploy Agent Honk.</p>
+          </div>
+        </noscript>
+      </section>
+    </main>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-col">
+        <strong>Department of Romantic Affairs</strong>
+        <p>1402 Love Letter Lane, Suite 404 (Elevator Broken) · Washington, D.C. 00000</p>
+        <p class="footer-fine">Office of Date Authorization · Form Filing Portal Rev. 2026</p>
+      </div>
+      <div class="footer-col footer-links">
+        <button type="button" class="footer-secret-btn" id="btn-secret-bureau" title="Nothing to see here">Form B-00 (Do Not Open)</button>
+        <button type="button" class="footer-link-btn" id="btn-reopen-terms">Inspect Terms (DRA-TC)</button>
+        <button type="button" class="footer-link-btn" id="btn-open-accessibility">Accessibility &amp; Calm Mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Floating UI Layers -->
+  <div id="notification-stack" class="notification-stack" aria-live="polite"></div>
+  <div id="popup-layer" class="popup-layer"></div>
+  <div id="modal-layer" class="modal-layer"></div>
+  <div id="goose-layer" class="goose-layer" aria-hidden="true"></div>
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <!-- Useless Federal Chatbot Widget (CLIPPY-GS1) -->
+  <div class="chatbot-widget" id="chatbot-widget" hidden>
+    <div class="chatbot-panel" id="chatbot-panel" hidden>
+      <div class="chatbot-header">
+        <div>
+          <strong>CLIPPY-GS1</strong>
+          <span>Automated Inefficiency Assistant</span>
+        </div>
+        <button type="button" class="chatbot-close" id="btn-chatbot-close" aria-label="Close assistant">×</button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages"></div>
+      <div class="chatbot-quick" id="chatbot-quick"></div>
+      <form class="chatbot-form" id="chatbot-form">
+        <input type="text" id="chatbot-input" placeholder="Ask a question we won't answer..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <button type="button" class="chatbot-fab" id="btn-chatbot-fab" aria-label="Open unhelpful federal assistant">
+      <span class="chatbot-fab__icon">📎</span>
+      <span class="chatbot-fab__text">Need Help?</span>
+    </button>
+  </div>
+
+  <!-- Application Entry Point -->
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

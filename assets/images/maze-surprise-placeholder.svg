@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+  <rect width="420" height="280" fill="#fff8eb"/>
+  <rect x="10" y="10" width="400" height="260" fill="none" stroke="#b42318" stroke-width="5"/>
+  <!-- Giant dramatic federal goose -->
+  <g transform="translate(210,122)">
+    <ellipse cx="0" cy="24" rx="54" ry="30" fill="#fff" stroke="#1a1f2b" stroke-width="4"/>
+    <path d="M22 4 C28 -30 42 -58 56 -56 C70 -54 70 -36 52 -24 C42 -12 40 10 38 22" fill="#fff" stroke="#1a1f2b" stroke-width="4"/>
+    <polygon points="62,-49 94,-42 64,-34" fill="#e67a00" stroke="#1a1f2b" stroke-width="3"/>
+    <circle cx="56" cy="-46" r="4" fill="#1a1f2b"/>
+    <line x1="50" y1="-56" x2="62" y2="-50" stroke="#1a1f2b" stroke-width="3"/>
+    <!-- Tiny tie -->
+    <polygon points="36,-2 44,-2 48,18 40,26 32,18" fill="#b42318" stroke="#1a1f2b" stroke-width="1.5"/>
+  </g>
+  <text x="210" y="210" text-anchor="middle" font-family="Impact, Georgia, serif" font-size="30" fill="#b42318">HONK! YOU PASSED!</text>
+  <text x="210" y="236" text-anchor="middle" font-family="monospace" font-size="12" fill="#333b4d">Maze cleared. Agent Honk is mildly impressed.</text>
+  <text x="210" y="255" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#6b7280">(Drop your own meme in config/media.js -> mazeSurpriseImage)</text>
+</svg>

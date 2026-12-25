@@ -1,0 +1,720 @@
+/* ============================================================================
+ * STAGE-SPECIFIC STYLES — All 12 Stages
+ * ============================================================================ */
+
+/* Stage 0: Portal Landing */
+.portal-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 0.9fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.portal-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 1.15rem 0;
+}
+
+.kpi-box {
+  background: var(--paper-100);
+  border: 1px solid var(--paper-edge);
+  padding: 0.65rem;
+  text-align: center;
+}
+
+.kpi-box__num {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  display: block;
+}
+
+.kpi-box__label {
+  font-size: 0.71rem;
+  color: var(--ink-500);
+}
+
+.portal-dossier {
+  background: #f0e3be;
+  border: 2px solid #b89f6b;
+  padding: 1rem;
+  position: relative;
+  transform: rotate(1.2deg);
+  box-shadow: 4px 6px 0 rgba(11, 31, 58, 0.14);
+}
+
+.portal-dossier h3 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+.portal-dossier ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.83rem;
+}
+
+.dept-directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.dept-card {
+  background: #fffdf8;
+  border: 1px solid var(--paper-edge);
+  border-top: 3px solid var(--navy-700);
+  padding: 0.6rem 0.7rem;
+  font-size: 0.79rem;
+}
+
+.dept-card strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  margin-bottom: 0.18rem;
+}
+
+/* Stage 1: Password checklist */
+.pw-rules {
+  list-style: none;
+  padding: 0.65rem 0.8rem;
+  margin: 0.45rem 0 0;
+  background: var(--paper-100);
+  border: 1px dashed var(--paper-edge);
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+}
+
+.pw-rules li.ok {
+  color: var(--approved-green);
+  font-weight: 600;
+}
+
+.pw-rules li.bad {
+  color: var(--stamp-red);
+}
+
+/* Stage 2: Terms & Conditions */
+.terms-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.terms-scroll-meter {
+  height: 10px;
+  background: var(--paper-200);
+  border: 1px solid var(--paper-edge);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.terms-scroll-meter__fill {
+  height: 100%;
+  width: 0%;
+  background: var(--navy-700);
+  transition: width 0.15s ease;
+}
+
+.terms-scrollbox {
+  height: 430px;
+  overflow-y: auto;
+  background: #fffefb;
+  border: 2px solid #968970;
+  padding: 1.2rem 1.4rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.terms-scrollbox h3 {
+  font-family: var(--font-serif);
+  color: var(--navy-900);
+  font-size: 1.05rem;
+  border-bottom: 1px solid var(--paper-300);
+  padding-bottom: 0.25rem;
+  margin: 1.5rem 0 0.65rem;
+}
+
+.terms-scrollbox h3:first-child {
+  margin-top: 0;
+}
+
+.terms-interlude {
+  margin: 1.6rem 0;
+  padding: 1rem 1.2rem;
+  background: #fbf3df;
+  border-left: 4px solid var(--amber-600);
+  font-style: italic;
+}
+
+.terms-clause-highlight {
+  background: #fff7cf;
+  border: 1px dashed #b58d12;
+  padding: 0.65rem 0.85rem;
+  margin: 0.9rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+}
+
+/* Stage 3: CAPTCHA */
+.captcha-card {
+  max-width: 470px;
+  margin: 0.75rem auto;
+  border: 2px solid #b5bcc7;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.captcha-card__head {
+  background: #1a56b0;
+  color: #fff;
+  padding: 0.8rem 1rem;
+}
+
+.captcha-card__head p {
+  margin: 0;
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+.captcha-card__head strong {
+  font-size: 1.08rem;
+}
+
+.captcha-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  padding: 6px;
+}
+
+.captcha-tile {
+  position: relative;
+  border: 3px solid transparent;
+  background: #eef1f5;
+  padding: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.72rem;
+  transition: transform 0.1s ease, border-color 0.1s ease;
+}
+
+.captcha-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.captcha-tile__caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(11, 31, 58, 0.78);
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 0.18rem 0.25rem;
+}
+
+.captcha-tile.is-selected {
+  border-color: #1a56b0;
+  transform: scale(0.94);
+}
+
+.captcha-tile.is-selected::after {
+  content: "✓";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1a56b0;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+}
+
+.captcha-slider-track {
+  position: relative;
+  height: 54px;
+  background: linear-gradient(90deg, #ede6d6, #e0d3b6);
+  border: 2px dashed var(--navy-700);
+  margin: 1rem 0;
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.captcha-slider-target {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 48px;
+  border: 2px solid var(--approved-green);
+  background: rgba(30, 94, 62, 0.16);
+  display: grid;
+  place-items: center;
+  font-size: 0.65rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--approved-green);
+}
+
+.captcha-fake-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  background: #f9f9f9;
+  border: 1px solid #d3d3d3;
+  max-width: 360px;
+  margin: 0.85rem auto;
+}
+
+/* Stage 4: Email OTP */
+.otp-input-row {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.otp-code-field {
+  font-family: var(--font-mono) !important;
+  font-size: 1.5rem !important;
+  letter-spacing: 0.35em;
+  text-align: center;
+  max-width: 240px;
+  font-weight: 700;
+}
+
+/* Stage 5: Exam */
+.exam-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  background: var(--paper-200);
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--paper-edge);
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.exam-options {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1rem 0;
+}
+
+.exam-option {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 0.95rem;
+  background: #fff;
+  border: 2px solid #b5bcc7;
+  border-radius: var(--radius-xs);
+  font-size: 0.92rem;
+  color: var(--ink-900);
+}
+
+.exam-option:hover {
+  border-color: var(--navy-700);
+  background: #f2f6fc;
+}
+
+.exam-option.is-wrong {
+  border-color: var(--stamp-red);
+  background: var(--stamp-red-bg);
+}
+
+.exam-option.is-right {
+  border-color: var(--approved-green);
+  background: var(--approved-green-bg);
+}
+
+/* Stage 6: Micro-Certification (12x12 Tiny Checkbox) */
+.micro-arena {
+  background: #fff;
+  border: 2px solid var(--ink-700);
+  padding: 1.4rem;
+  margin: 1rem 0;
+  position: relative;
+}
+
+.micro-wall-text {
+  font-size: 0.75rem;
+  color: var(--ink-500);
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.micro-checkbox-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  vertical-align: middle;
+  margin: 0 0.2rem;
+}
+
+.micro-checkbox {
+  /* Deliberately exact 12x12 CSS px target! */
+  width: 12px !important;
+  height: 12px !important;
+  min-width: 12px !important;
+  min-height: 12px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  cursor: crosshair;
+  accent-color: var(--approved-green);
+  vertical-align: middle;
+}
+
+.micro-arena.is-magnified .micro-target-line {
+  transform: scale(2.1);
+  transform-origin: left center;
+  display: inline-block;
+  background: #fff7cf;
+  padding: 0.15rem 0.4rem;
+  border: 1px dashed var(--amber-600);
+}
+
+/* Stage 7: Bureaucratic Canvas Maze */
+.maze-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.maze-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: #141c2b;
+  border: 3px solid var(--navy-900);
+  padding: 0.75rem;
+  border-radius: var(--radius-xs);
+  user-select: none;
+  touch-action: none;
+}
+
+#maze-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  cursor: crosshair;
+  background: #1a2438;
+  border: 2px solid #f0bd4f;
+}
+
+.maze-surprise-img {
+  max-width: 420px;
+  margin: 0.75rem auto;
+  border: 3px solid var(--stamp-red);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+
+/* Stage 8: Clearance Center / Notification Simulator */
+.clearance-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.clearance-inbox {
+  display: grid;
+  gap: 0.55rem;
+  max-height: 410px;
+  overflow-y: auto;
+  padding: 0.5rem;
+  background: #eae3d2;
+  border: 2px inset #b9ae98;
+}
+
+.notif-ticket {
+  background: #fffdf8;
+  border: 1px solid #b5ab98;
+  border-left: 5px solid var(--navy-700);
+  padding: 0.65rem 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.notif-ticket--priority {
+  border-left-color: var(--stamp-red);
+  background: #fff7f6;
+}
+
+.notif-ticket--honk {
+  border-left-color: #d96b00;
+  background: #fff8eb;
+}
+
+.notif-ticket.is-cleared {
+  opacity: 0.58;
+  background: #eff4f0;
+  border-left-color: var(--approved-green);
+}
+
+.notif-ticket__meta {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--ink-500);
+  margin-bottom: 0.15rem;
+}
+
+/* Stage 9: Delayed Gift Memo */
+.memo-letterhead {
+  border-top: 4px double var(--ink-900);
+  border-bottom: 2px solid var(--ink-900);
+  padding: 0.65rem 0;
+  margin-bottom: 1.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.9fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.gift-photo-frame {
+  background: #fff;
+  padding: 0.65rem 0.65rem 1.4rem;
+  border: 1px solid #bfb39c;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+  transform: rotate(1.5deg);
+  text-align: center;
+}
+
+.gift-photo-frame figcaption {
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  margin-top: 0.45rem;
+  color: var(--ink-700);
+}
+
+.signature-block {
+  margin-top: 1.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--paper-edge);
+  font-family: var(--font-serif);
+}
+
+.signature-hand {
+  font-family: var(--font-hand);
+  font-size: 2rem;
+  color: var(--navy-900);
+  line-height: 1.1;
+}
+
+/* Stage 10: YES / Evasive NO Decision Panel */
+.decision-arena {
+  position: relative;
+  min-height: 290px;
+  background: linear-gradient(180deg, #fffdf7 0%, #f5ebd4 100%);
+  border: 3px double var(--navy-900);
+  padding: 2rem 1.2rem;
+  margin: 1.2rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+}
+
+.decision-question {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2.8vw, 1.9rem);
+  color: var(--navy-900);
+  margin: 0 0 1.4rem;
+  max-width: 24ch;
+  position: relative;
+  z-index: 2;
+}
+
+.decision-buttons-stage {
+  /* Intentionally static so .btn-no-evasive.is-floating positions directly inside #decision-arena! */
+  position: static;
+  width: 100%;
+  min-height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.btn-yes-hero {
+  position: relative;
+  z-index: 3;
+  font-size: 1.15rem;
+  padding: 0.9rem 2rem;
+  background: var(--approved-green);
+  color: #fff;
+  border: 3px solid #134029;
+  box-shadow: 0 5px 0 #134029, 0 10px 24px rgba(30, 94, 62, 0.28);
+  transition: transform 0.2s ease, background 0.15s ease;
+}
+
+.btn-yes-hero:hover {
+  background: var(--approved-green-light);
+}
+
+.btn-no-evasive {
+  position: relative;
+  z-index: 4;
+  background: #f5f5f5;
+  color: var(--ink-700);
+  border: 2px solid #7d8594;
+  padding: 0.72rem 1.4rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+  touch-action: manipulation;
+  user-select: none;
+  transition: left 0.14s cubic-bezier(0.22, 1, 0.36, 1), top 0.14s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-no-evasive.is-floating {
+  position: absolute;
+  margin: 0;
+}
+
+.no-excuse-log {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  min-height: 1.5em;
+  color: var(--stamp-red);
+  margin-top: 0.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Stage 11: Approved Certificate & Date Planner */
+.certificate-frame {
+  background: #fffcf6;
+  border: 6px double #8a6421;
+  outline: 2px solid #6f1d2e;
+  outline-offset: -12px;
+  padding: clamp(1.5rem, 4vw, 2.8rem);
+  text-align: center;
+  box-shadow: 0 18px 46px rgba(75, 18, 32, 0.16);
+}
+
+.certificate-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.2em;
+  color: #8a6421;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+}
+
+.certificate-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 4.2vw, 2.7rem);
+  color: #6f1d2e;
+  margin: 0 0 0.5rem;
+}
+
+.certificate-message {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  max-width: 60ch;
+  margin: 1.1rem auto;
+  color: #2d2022;
+}
+
+.certificate-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 0.65rem;
+  margin: 1.5rem 0;
+}
+
+.date-voucher-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+  text-align: left;
+  margin: 1rem 0;
+}
+
+.voucher-card {
+  background: #fff;
+  border: 2px dashed #c8a86b;
+  padding: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.voucher-card:hover {
+  transform: translateY(-2px);
+  border-color: #6f1d2e;
+}
+
+.voucher-card.is-selected {
+  border-style: solid;
+  border-color: #6f1d2e;
+  background: #fcf3ee;
+}
+
+.voucher-card strong {
+  display: block;
+  color: #6f1d2e;
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 780px) {
+  .portal-hero,
+  .gift-grid {
+    grid-template-columns: 1fr;
+  }
+  .portal-kpis {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

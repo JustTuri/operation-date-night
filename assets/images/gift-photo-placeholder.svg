@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#f3e8c8"/>
+  <rect x="16" y="16" width="368" height="288" fill="#fffdf6" stroke="#b89f6b" stroke-width="3" stroke-dasharray="8 6"/>
+  <g transform="translate(200,126)">
+    <rect x="-48" y="-34" width="96" height="68" rx="4" fill="#dfe7f2" stroke="#0b1f3a" stroke-width="3"/>
+    <path d="M-48 -24 L0 8 L48 -24" fill="none" stroke="#0b1f3a" stroke-width="3"/>
+    <path d="M0 10 C0 10 -14 -2 -14 -11 C-14 -17 -9 -20 -5 -17 C-2 -15 0 -12 0 -12 C0 -12 2 -15 5 -17 C9 -20 14 -17 14 -11 C14 -2 0 10 0 10 Z" fill="#b42318"/>
+  </g>
+  <text x="200" y="210" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#0b1f3a">EXHIBIT A: GIFT EVIDENCE</text>
+  <text x="200" y="236" text-anchor="middle" font-family="monospace" font-size="12" fill="#556072">Replace assets/images/gift-photo-placeholder.svg</text>
+  <text x="200" y="255" text-anchor="middle" font-family="monospace" font-size="12" fill="#556072">with your photo in config/media.js</text>
+  <g transform="rotate(-10 300 72)">
+    <rect x="234" y="48" width="130" height="36" rx="4" fill="rgba(180,35,24,0.12)" stroke="#b42318" stroke-width="3"/>
+    <text x="299" y="71" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#b42318">DELAYED</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+/* ============================================================================
+ * DESIGN TOKENS — Operation Date Night (Department of Romantic Affairs)
+ * Mid-century federal stationery meets early-2000s gov web & modern dark UX.
+ * Shifts smoothly to warm gilded romance on Stage 11 (APPLICATION APPROVED).
+ * ============================================================================ */
+
+:root {
+  /* Core institutional palette */
+  --navy-950: #07162a;
+  --navy-900: #0b1f3a;
+  --navy-800: #132e54;
+  --navy-700: #1e4273;
+  --navy-100: #dfe7f2;
+
+  /* Archival paper & manila */
+  --paper-50: #fcfaf4;
+  --paper-100: #f6f1e3;
+  --paper-200: #ede4ce;
+  --paper-300: #dfd2b5;
+  --paper-edge: #c4b391;
+
+  /* Ink */
+  --ink-900: #1a1f2b;
+  --ink-700: #333b4d;
+  --ink-500: #556072;
+  --ink-300: #8792a4;
+
+  /* Federal semantic stamps */
+  --stamp-red: #b42318;
+  --stamp-red-dark: #871810;
+  --stamp-red-bg: #fceae8;
+
+  --approved-green: #1e5e3e;
+  --approved-green-light: #2b7a52;
+  --approved-green-bg: #e7f3ec;
+
+  --amber-600: #b57b0a;
+  --amber-bg: #fdf4dc;
+
+  /* Retro OS chrome (strictly for popups, fake errors & cookie hell) */
+  --win-gray: #d4d8df;
+  --win-light: #f4f6f9;
+  --win-shadow: #7a818c;
+  --win-dark: #373c45;
+  --win-blue: #0b3c82;
+
+  /* Typography */
+  --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-hand: "Caveat", "Comic Sans MS", cursive;
+
+  /* Layout & elevation */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-paper: 0 2px 0 rgba(11, 31, 58, 0.08), 0 12px 28px rgba(11, 31, 58, 0.1);
+  --shadow-float: 0 18px 46px rgba(7, 22, 42, 0.28);
+  --shadow-win: 2px 2px 0 #1a1f2b;
+
+  /* Dynamic accent (overridden in approved mode) */
+  --accent-primary: var(--navy-900);
+  --accent-secondary: var(--stamp-red);
+  --bg-canvas: #e5decb;
+  --header-bg: linear-gradient(135deg, #0b1f3a 0%, #15345f 65%, #0e2748 100%);
+  --transition-theme: 0.65s ease;
+}
+
+/* Transformation when APPLICATION APPROVED is reached */
+body.theme-approved {
+  --bg-canvas: #f4e9dd;
+  --accent-primary: #6f1d2e;
+  --accent-secondary: #b08941;
+  --header-bg: linear-gradient(135deg, #4b1220 0%, #731d31 55%, #4a1322 100%);
+  --paper-50: #fffcf7;
+  --paper-100: #fbf4ea;
+  --paper-edge: #d8be9a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

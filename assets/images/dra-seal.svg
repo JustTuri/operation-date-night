@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Department of Romantic Affairs Fictional Seal">
+  <defs>
+    <path id="topArc" d="M 32,100 A 68,68 0 1,1 168,100" />
+    <path id="botArc" d="M 168,102 A 68,68 0 1,1 32,102" />
+  </defs>
+  <!-- Outer gold & navy rings -->
+  <circle cx="100" cy="100" r="96" fill="#0B1F3A" stroke="#D7B46A" stroke-width="5"/>
+  <circle cx="100" cy="100" r="87" fill="none" stroke="#D7B46A" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="100" cy="100" r="56" fill="#F6F1E3" stroke="#D7B46A" stroke-width="3"/>
+  <circle cx="100" cy="100" r="50" fill="none" stroke="#0B1F3A" stroke-width="1.2"/>
+
+  <!-- Circular motto text -->
+  <text fill="#F6F1E3" font-family="Georgia, serif" font-size="11.5" font-weight="700" letter-spacing="1.6">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">DEPT. OF ROMANTIC AFFAIRS</textPath>
+  </text>
+  <text fill="#D7B46A" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">AMOR PER FORMULARIUM</textPath>
+  </text>
+
+  <!-- Stars -->
+  <text x="27" y="104" fill="#D7B46A" font-size="12" text-anchor="middle">★</text>
+  <text x="173" y="104" fill="#D7B46A" font-size="12" text-anchor="middle">★</text>
+
+  <!-- Crossed rubber stamps -->
+  <g stroke="#0B1F3A" stroke-width="2" fill="#8A6421">
+    <rect x="64" y="106" width="72" height="10" rx="2" transform="rotate(-28 100 100)" fill="#B42318"/>
+    <rect x="64" y="106" width="72" height="10" rx="2" transform="rotate(28 100 100)" fill="#1E5E3E"/>
+  </g>
+
+  <!-- Center clipboard -->
+  <rect x="78" y="68" width="44" height="58" rx="4" fill="#FFFDF6" stroke="#0B1F3A" stroke-width="2.5"/>
+  <rect x="89" y="62" width="22" height="11" rx="2" fill="#D7B46A" stroke="#0B1F3A" stroke-width="2"/>
+  <!-- Red heart stamped on the form -->
+  <path d="M100 108 C100 108 86 98 86 89 C86 83 91 80 95 83 C97.5 84.8 100 88 100 88 C100 88 102.5 84.8 105 83 C109 80 114 83 114 89 C114 98 100 108 100 108 Z" fill="#B42318"/>
+  <!-- Tiny paper lines -->
+  <line x1="86" y1="115" x2="114" y2="115" stroke="#0B1F3A" stroke-width="2"/>
+  <line x1="86" y1="120" x2="106" y2="120" stroke="#0B1F3A" stroke-width="1.5"/>
+
+  <!-- Tiny laurel accents -->
+  <g fill="#1E5E3E">
+    <ellipse cx="64" cy="100" rx="4" ry="2" transform="rotate(-40 64 100)"/>
+    <ellipse cx="66" cy="112" rx="4" ry="2" transform="rotate(-15 66 112)"/>
+    <ellipse cx="136" cy="100" rx="4" ry="2" transform="rotate(40 136 100)"/>
+    <ellipse cx="134" cy="112" rx="4" ry="2" transform="rotate(15 134 112)"/>
+  </g>
+</svg>

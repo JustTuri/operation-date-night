@@ -1,0 +1,208 @@
+/* ============================================================================
+ * AGENT HONK — The In-Universe Federal Audit Goose Virus ("Operation Waterfowl-07")
+ * Leaves muddy footprints, waddles across paperwork, drags sticky notes &
+ * memes, blocks proceed buttons, and intercepts clicks in front of them.
+ * ============================================================================ */
+
+.goose-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 180;
+  overflow: hidden;
+}
+
+.goose-entity {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 74px;
+  height: 74px;
+  pointer-events: auto;
+  cursor: pointer;
+  transform-origin: center bottom;
+  user-select: none;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.28));
+  z-index: 192;
+  will-change: transform;
+}
+
+.goose-entity.is-walking svg {
+  animation: gooseWaddle 0.28s infinite alternate ease-in-out;
+}
+
+.goose-entity.is-angry {
+  filter: drop-shadow(0 0 10px rgba(217, 75, 0, 0.75));
+}
+
+.goose-entity.is-intercepting {
+  filter: drop-shadow(0 0 12px rgba(240, 189, 79, 0.95));
+  z-index: 205;
+}
+
+@keyframes gooseWaddle {
+  from { transform: rotate(-5deg) translateY(0); }
+  to { transform: rotate(5deg) translateY(-3px); }
+}
+
+.goose-speech {
+  position: absolute;
+  bottom: 72px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff8eb;
+  border: 2px solid #1a1f2b;
+  color: #1a1f2b;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.16rem 0.42rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  box-shadow: 2px 2px 0 #1a1f2b;
+  pointer-events: none;
+}
+
+/* Muddy webbed footprints */
+.goose-footprint {
+  position: fixed;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  opacity: 0.52;
+  z-index: 175;
+  animation: footprintFade 7s forwards ease-out;
+}
+
+@keyframes footprintFade {
+  0% { opacity: 0.52; }
+  70% { opacity: 0.35; }
+  100% { opacity: 0; }
+}
+
+/* Feather puff on shoo */
+.goose-feather {
+  position: fixed;
+  width: 12px;
+  height: 6px;
+  background: #fff;
+  border: 1px solid #d7d2c8;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 195;
+  animation: featherDrift 0.9s forwards ease-out;
+}
+
+@keyframes featherDrift {
+  from { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  to { transform: translate(var(--dx, 35px), var(--dy, -40px)) rotate(190deg); opacity: 0; }
+}
+
+/* Draggable memos & sticky notes brought in by Agent Honk */
+.goose-note {
+  position: fixed;
+  pointer-events: auto;
+  width: 225px;
+  max-width: calc(100vw - 2rem);
+  background: #fff3a1;
+  border: 2px solid #7d6800;
+  box-shadow: 4px 6px 0 rgba(0, 0, 0, 0.22);
+  padding: 0.65rem 0.75rem 0.75rem;
+  z-index: 186;
+  cursor: grab;
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: #1f1b05;
+  transform: rotate(var(--rot, -2deg));
+}
+
+.goose-note:active {
+  cursor: grabbing;
+}
+
+.goose-note--memo {
+  background: #fffdf5;
+  border-color: var(--navy-900);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.45;
+  width: 255px;
+}
+
+.goose-note__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.25);
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.goose-note__close {
+  background: var(--stamp-red);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  line-height: 1;
+  padding: 0;
+  border-radius: 2px;
+  font-size: 0.75rem;
+}
+
+.goose-note__img {
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  margin-top: 0.4rem;
+  background: #fff;
+}
+
+/* Decoy stolen cursor (purely visual so user always keeps real OS cursor!) */
+.goose-decoy-cursor {
+  position: fixed;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 198;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.4));
+}
+
+/* Floating goose action pill (crumb / shoo / contain) */
+.goose-control-strip {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 189;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #fff8eb;
+  border: 2px solid #1a1f2b;
+  box-shadow: 3px 3px 0 #1a1f2b;
+  padding: 0.32rem 0.55rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  pointer-events: auto;
+}
+
+.goose-control-strip button {
+  background: #1a1f2b;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.2rem 0.52rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.goose-control-strip button:hover {
+  background: var(--stamp-red);
+}
